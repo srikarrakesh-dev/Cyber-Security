@@ -1,4 +1,69 @@
 
+Scanned Results of NMAP:
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-08-04 14:49 IST
+Nmap scan report for 10.130.106.1
+Host is up (0.0036s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+
+Nmap scan report for 10.130.106.7
+Host is up (0.0083s latency).
+Not shown: 991 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+22/tcp   closed ssh
+80/tcp   open   http
+443/tcp  open   https
+902/tcp  open   iss-realsecure
+5988/tcp closed wbem-http
+5989/tcp closed wbem-https
+8000/tcp open   http-alt
+8300/tcp open   tmi
+9080/tcp open   glrpc
+
+Nmap scan report for 10.130.106.12
+Host is up (0.011s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+49/tcp   open  tacacs
+80/tcp   open  http
+443/tcp  open  https
+5432/tcp open  postgresql
+
+Nmap scan report for 10.130.106.15
+Host is up (0.011s latency).
+Not shown: 996 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+3000/tcp open  ppp
+8080/tcp open  http-proxy
+
+Nmap scan report for 10.130.106.51
+Host is up (0.010s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+
+Nmap scan report for 10.130.106.57
+Host is up (0.010s latency).
+Not shown: 997 filtered tcp ports (no-response)
+PORT    STATE  SERVICE
+22/tcp  open   ssh
+80/tcp  open   http
+443/tcp closed https
+
+Nmap done: 256 IP addresses (6 hosts up) scanned in 9.46 seconds
+
+
+
+
+
+
 
 
 
