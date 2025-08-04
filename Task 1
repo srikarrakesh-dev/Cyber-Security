@@ -1,0 +1,32 @@
+
+
+
+
+Interview Questions:
+What is an open port?
+
+An open port is a network port that is listening for incoming connections. It is exposed to the network and can be accessed by other devices.
+
+How does Nmap perform a TCP SYN scan?
+Nmap sends SYN packets to the target system. If the port is open, the system responds with a SYN-ACK packet. If the port is closed, the system sends a RST packet. This is a stealthy scan, as it doesn’t complete the TCP handshake.
+
+What risks are associated with open ports?
+Open ports can expose services that may be vulnerable to attacks. If attackers can reach these services, they may exploit known vulnerabilities, gaining unauthorized access or compromising the system.
+
+Explain the difference between TCP and UDP scanning.
+TCP is a connection-oriented protocol, so scanning involves checking whether the port responds to a SYN request (connection). UDP is connectionless, so scanning involves checking if a response (such as ICMP "port unreachable") is received when a packet is sent.
+
+How can open ports be secured?
+
+Open ports can be secured by using firewalls, employing strong authentication methods, using encryption, regularly patching services, and disabling unused services.
+What is a firewall's role regarding ports?
+
+A firewall filters network traffic based on rules, blocking or allowing traffic to specific ports based on security policies. It prevents unauthorized access and reduces attack vectors.
+
+What is a port scan and why do attackers perform it?
+
+A port scan is an attempt to discover open ports and services on a remote system. Attackers perform port scans to identify vulnerabilities or entry points into a system.
+How does Wireshark complement port scanning?
+
+Wireshark captures network traffic and allows detailed analysis of packets. It helps in understanding how devices communicate and identifying potential threats, such as suspicious communication or unencrypted traffic.
+
